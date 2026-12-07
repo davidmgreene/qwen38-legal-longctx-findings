@@ -1,6 +1,6 @@
 # De-identified extraction prompt (structure of a production prompt)
 
-Status: internal, mechanical, not reviewed. This is a rewritten, de-identified copy of the *structure* of one production extraction prompt: copy line items from a printed statement into JSON. Field names are generic, nothing here names a firm, client, vendor, case or workflow, and the example is invented. It is not a verbatim copy of anything in production. Local models are used for this kind of bulk, mechanical copying only; a person checks the output.
+This is a rewritten, de-identified copy of the *structure* of one production extraction prompt: copy line items from a printed statement into JSON. Field names are generic, nothing here names a firm, client, vendor, case or workflow, and the example is invented. It is not a verbatim copy of anything in production. Local models are used for this kind of bulk, mechanical copying only; a person checks the output.
 
 ## Settings we run it with
 

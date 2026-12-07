@@ -1,6 +1,6 @@
 # Scrub report
 
-Status: draft for review; internal, mechanical, not reviewed. The repo is intended to be public after review, so the rules are strict: no client, case, party, judge, file-number, dollar or address data; no internal paths; no description of any particular matter; no statements about results or outcomes for clients.
+The repo is public, so the rules are strict: no client, case, party, judge, file-number, dollar or address data; no internal paths; no description of any particular matter; no statements about results or outcomes for clients.
 
 Scanned before the commit with `scrub_scan_1207_V1.py` (kept outside this repo; it reads the practice's client list read-only, so it is not published). 29 files scanned (everything except `.git` and this report), 535 client/party name tokens checked as whole words, case-insensitive.
 

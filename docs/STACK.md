@@ -1,6 +1,6 @@
 # Our local stack, and how we use Claude Code to run it
 
-Status: draft for review; internal, mechanical, not reviewed. This describes the pattern, not our deployment: names, addresses, ports, paths and scheduled-job details are deliberately left out.
+This describes the pattern, not our deployment: names, addresses, ports, paths and scheduled-job details are deliberately left out.
 
 ## 1. Backend: Ollama on llama.cpp
 

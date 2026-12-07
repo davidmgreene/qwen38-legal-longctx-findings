@@ -1,6 +1,6 @@
 # Findings: Qwen3.8 27B (and Qwen4 35B-A3B) on bulk document tasks, one 24 GB GPU
 
-Status: **internal, mechanical, not reviewed.** Small samples, one machine, our own synthetic gold answers. Treat every number as a lead, not a benchmark. One task is 3.3 points in the 30-task sets and 1.1 points in the 90-task set, so gaps under about 7 points on 30 tasks are noise.
+Small samples, one machine, our own synthetic gold answers. Treat every number as a lead, not a benchmark. One task is 3.3 points in the 30-task sets and 1.1 points in the 90-task set, so gaps under about 7 points on 30 tasks are noise.
 
 **Why local (short version).** Client documents carry privilege, work-product and confidentiality duties. Today, bulk document processing (extraction, classification, summarization) runs on our own hardware with local models, while a cloud AI assistant (Claude Code) orchestrates the work and verifies the local models' output, under the vendor's commercial terms. Our goal is to move more of the work fully local as local models get more capable; that is the reason for this repo and for our interest in a fine-tune. We keep this repo to synthetic data and aggregate scores, and would test any checkpoint in-house, reporting scores only. For this setting we need: no memorized data leaking into outputs, predictable "not stated" behavior over fabrication, and deterministic JSON that can be checked mechanically. See the README for the longer version.
 

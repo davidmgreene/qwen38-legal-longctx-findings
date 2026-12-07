@@ -1,6 +1,6 @@
 # Qwen3.8 27B on long-context legal-document bulk tasks: test findings and an eval you can run
 
-**Status: draft for review. Tested by Greene Trial Law, a Florida plaintiff construction-defect litigation firm.** Internal, mechanical, not reviewed.
+**Tested by Greene Trial Law, a Florida plaintiff construction-defect litigation firm.** Published December 2026.
 
 This repo is written for people fine-tuning Qwen3.8 27B (for example, in the Level1Techs community). We run Qwen3.8 locally for **bulk, mechanical document work** at a litigation firm (classifying, extracting, flagging, summarizing). We would like a fine-tune that moves toward that use, and we are willing to run community fine-tunes through our own tests.
 
