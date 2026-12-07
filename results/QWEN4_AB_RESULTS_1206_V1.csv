@@ -1,0 +1,6 @@
+arm,model,num_ctx,n,schema_valid_pct,exact_match_pct,tokens_per_s,ttft_s_median,peak_vram_gb,peak_ollama_ram_gb,truncated,empty
+B0_q38_8k,qwen3.8:27b,8192,30,100.0,80.0,91.1,0.3,21.0,0.1,0,0
+B0_q38_16k,qwen3.8:27b,16384,30,100.0,83.3,91.5,0.32,21.7,0.1,0,0
+A1_q4km_8k,qwen4:35b-a3b-q4_K_M,8192,30,100.0,63.3,79.8,0.26,23.6,0.1,0,0
+A1_q4km_16k,qwen4:35b-a3b-q4_K_M,16384,30,100.0,63.3,77.4,0.26,23.6,0.2,0,0
+A2_iq4xs_16k,qwen4-unsloth:35b-a3b-ud-iq4_xs,16384,30,100.0,83.3,74.2,0.27,21.1,0.1,0,0

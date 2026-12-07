@@ -1,0 +1,13 @@
+arm,model,ctx,variant,think,n,schema_valid_pct,exact_pct,doctype_pct,extract_pct,audit_pct,audit_false_pos,tok_s,ttft_s,peak_vram_gb,ps,empty,truncated
+Q38_Q4KM_evid_medium,qwen3.8:27b,16384,evid,1,90,100.0,96.7,90.0,100.0,100.0,0,114.1,0.47,22.3,GB 100% GPU,0,0
+Q38_Q4KM_cont_medium,qwen3.8:27b,16384,cont,1,90,100.0,96.7,90.0,100.0,100.0,0,116.4,0.43,20.1,GB 100% GPU,0,0
+Q38_Q4KM_evid_low,qwen3.8:27b,16384,evid,low,90,100.0,97.8,93.3,100.0,100.0,0,116.7,0.44,22.1,GB 100% GPU,0,0
+Q38_Q4KM_evid_xhigh,qwen3.8:27b,16384,evid,xhigh,90,98.9,94.4,90.0,100.0,93.3,2,105.0,0.45,22.1,GB 100% GPU,1,1
+Q38_Q5KXL_evid_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_XL,16384,evid,1,90,98.9,97.8,100.0,96.7,96.7,0,35.9,0.53,22.3,GB 100% GPU,1,1
+Q38_Q5KXL_cont_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_XL,16384,cont,1,90,98.9,95.6,93.3,96.7,96.7,0,36.0,0.49,21.9,GB 100% GPU,1,1
+IQ4_evid_medium,qwen4-unsloth:35b-a3b-ud-iq4_xs,16384,evid,1,90,100.0,96.7,90.0,100.0,100.0,0,107.6,0.22,20.5,GB 100% GPU,0,0
+IQ4_cont_medium,qwen4-unsloth:35b-a3b-ud-iq4_xs,16384,cont,1,90,100.0,93.3,80.0,100.0,100.0,0,107.4,0.22,20.9,GB 100% GPU,0,0
+Q38_Q5KM_evid_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_M,16384,evid,1,90,100.0,95.6,90.0,96.7,100.0,0,37.3,0.47,22.6,GB 100% GPU,0,0
+Q38_Q5KM_cont_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_M,16384,cont,1,90,100.0,95.6,90.0,96.7,100.0,0,37.3,0.49,22.6,GB 100% GPU,0,0
+Q38_Q6K_evid_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q6_K,16384,evid,1,90,100.0,96.7,90.0,100.0,100.0,0,34.8,0.61,23.3,GB 100% GPU,0,0
+Q38_Q6K_cont_medium,hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q6_K,16384,cont,1,90,100.0,95.6,86.7,100.0,100.0,0,34.7,0.59,23.3,GB 100% GPU,0,0

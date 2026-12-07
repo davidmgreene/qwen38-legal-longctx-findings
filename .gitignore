@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+hard*_logs_*/
+*.log
+.env
+.secrets*
+*.gguf

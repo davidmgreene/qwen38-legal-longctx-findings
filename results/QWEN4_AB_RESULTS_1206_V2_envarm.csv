@@ -1,0 +1,12 @@
+arm,model,num_ctx,n,schema_valid_pct,exact_match_pct,tokens_per_s,ttft_s_median,peak_vram_gb,peak_ollama_ram_gb,truncated,empty,ps_processor,env_fa,env_kv
+T_A2_iq4xs_8k,qwen4-unsloth:35b-a3b-ud-iq4_xs,8192,30,100.0,83.3,85.8,0.2,21.3,0.1,0,0,GB 100% GPU,1,q8_0
+T_A3_q6k_8k,qwen4-q6k-1206,8192,30,100.0,83.3,52.4,0.37,23.4,0.1,0,0,GB 55%/45% CPU/GPU,1,q8_0
+T_A3_q6k_16k,qwen4-q6k-1206,16384,30,100.0,80.0,51.0,0.37,23.5,0.3,0,0,GB 55%/45% CPU/GPU,1,q8_0
+C_A1_q4km_8k,qwen4:35b-a3b-q4_K_M,8192,30,100.0,66.7,87.0,0.25,23.6,0.1,0,0,GB 100% GPU,1,q8_0
+C_A1_q4km_16k,qwen4:35b-a3b-q4_K_M,16384,30,100.0,66.7,73.2,0.26,23.6,0.2,0,0,GB 40%/60% CPU/GPU,1,q8_0
+C_A2_iq4xs_8k,qwen4-unsloth:35b-a3b-ud-iq4_xs,8192,30,100.0,83.3,79.5,0.26,20.2,0.1,0,0,GB 100% GPU,1,q8_0
+C_A2_iq4xs_16k,qwen4-unsloth:35b-a3b-ud-iq4_xs,16384,30,100.0,80.0,81.3,0.23,21.3,0.3,0,0,GB 100% GPU,1,q8_0
+C_A3_q6k_8k,qwen4-q6k-1206,8192,30,100.0,83.3,47.8,0.41,23.5,0.1,0,0,GB 55%/45% CPU/GPU,1,q8_0
+C_A3_q6k_16k,qwen4-q6k-1206,16384,30,100.0,83.3,46.6,0.4,23.6,0.2,0,0,GB 56%/44% CPU/GPU,1,q8_0
+F2_flashnext_q4km_8k,qwen3.8-flash-next:125b-a6b-q4_K_M,8192,30,100.0,70.0,8.8,6.32,23.3,0.1,0,0,GB 81%/19% CPU/GPU,1,q8_0
+F2_flashnext_q4km_16k,qwen3.8-flash-next:125b-a6b-q4_K_M,16384,30,100.0,70.0,8.6,8.37,23.3,0.3,0,0,GB 82%/18% CPU/GPU,1,q8_0
